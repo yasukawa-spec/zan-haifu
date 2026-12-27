@@ -1,7 +1,7 @@
 {
- "commit": "6408bec6307974947b92122a9e6dcb288561d225",
- "dirty": true,
- "made": "2026-12-27T14:56:25+09:00",
+ "commit": "44173f91235e156bec89836890a6dea692de8645",
+ "dirty": false,
+ "made": "2026-12-27T15:14:35+09:00",
  "pyodide": "314.0.8",
  "arrow": {
   "opts": {}
