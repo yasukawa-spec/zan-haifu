@@ -1,0 +1,17 @@
+Arrow v1.3-H60000 を閲覧ソフトで動かす束（arrow.mjs・arrow-worker.mjs・arrow-core.mjs・arrow-manifest.mjs・model/）
+
+arrow-core.mjs は、Arrow の配布物の source.zip の Java（GNU GPL v3）を書き換えて、TeaVM 0.17.1（Apache License 2.0。LICENSES/teavm/）で JS にした物。束の全体を GNU GPL v3（LICENSE）で配る。保証は無い。
+書き換えの中身と日付、作り方は arrow-web-source.zip の中の README.md・java/patches.mjs・java/web-arrow/・java/web-src/。
+この束の元のコード一式（作るための台本を含む）は arrow-web-source.zip。
+java/web-src/ の ai.djl・com.google.gson の型は、DJL・Gson のコードの写しではなく、Arrow が使う所だけを同じ名前で書いた物。
+model/ の3つのファイルは Arrow の配布物のまま（下の元の NOTICE.txt と LICENSES/model-MIT.txt）。
+LICENSES/ のうち、Windows の実行の部品（DJL・PyTorch・JNA・zstd-jni・Logback・SLF4J・Commons・Error Prone・Gson）の物は、
+この束には部品が入っていないが、元の配布物の LICENSES/ をそのまま写してある。
+
+---- 元の配布物の NOTICE.txt ----
+Arrow v1.3-H60000 · Windows x64 CPU · 2026-12-26
+
+Based on Epsilon-Prism 3P (KoutaChan). This distribution includes modifications for Zan rules, observation encoding, inference, and external-seat I/O. The covered Java program is provided under GNU GPL v3 (LICENSE). Source and build scripts for Arrow.jar are included in source.zip and rebuild.ps1. Original notices remain in source files. No warranty.
+The base model is Epsilon-Prism 3P u3-v413, copyright (c) 2026 KoutaChan. See LICENSES/model-MIT.txt for the original model notice. The included weights are the adapted Arrow checkpoint.
+
+The Windows runtime is a subset of the dependency classes and resources from the Epsilon-Prism 3P build. It contains DJL / djl-rocm and the Windows CPU JNI bridge, Gson, SLF4J, Logback, Java Native Access, Commons libraries and zstd-jni. Other platform natives are omitted. The native folder contains the local PyTorch 2.11.0 Windows CPU runtime. Third-party notices are under LICENSES. The Java runtime and the host table are separate prerequisites.

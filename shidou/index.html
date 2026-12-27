@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>ザン三麻　指導対局</title>
+<style>
+body{margin:0;background:#0f1a14;color:#e8efe9;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;line-height:1.7}
+main{max-width:640px;margin:0 auto;padding:28px 18px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:#9fb3a6;font-size:14px;margin:0 0 20px}
+.card{background:#16261d;border:1px solid #2a4434;border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.card h2{font-size:16px;margin:0 0 8px}
+label{display:block;margin:0 0 10px}
+input{font:inherit;font-size:17px;padding:8px 10px;border-radius:8px;border:1px solid #2a4434;background:#0f1a14;color:#e8efe9;width:100%;box-sizing:border-box;margin-top:4px}
+button{font:inherit;font-size:17px;font-weight:700;padding:10px 22px;border-radius:8px;border:0;background:#e0b84c;color:#1b1406;cursor:pointer}
+button.sub2{background:#2a4434;color:#e8efe9;font-size:15px;padding:8px 16px}
+button:disabled{opacity:.5;cursor:default}
+#msg,#emsg{margin:10px 0 0;min-height:1.7em}.ng{color:#ff9a8a}
+ul{margin:0;padding-left:1.2em}li{margin:2px 0}
+.ver{color:#6f8576;font-size:12px;margin:18px 0 0}
+#game{position:fixed;inset:0;width:100%;height:100%;border:0;background:#0f1a14;display:none}
+body.playing{overflow:hidden}body.playing main{display:none}body.playing #game{display:block}
+#over{position:fixed;inset:0;background:#0f1a14;display:none;flex-direction:column}
+#over.on{display:flex}#over iframe{flex:1;border:0;width:100%;background:#fff}
+#over div{padding:6px 10px;background:#16261d;text-align:right}
+</style></head>
+<body><main>
+<h1>ザン三麻　指導対局</h1>
+<p class="sub">この携帯（パソコン）の中だけで動きます</p>
+<div class="card"><h2>対局</h2>
+<label>名前<input id="name" maxlength="40" autocomplete="nickname"></label>
+<button type="button" id="start">対局を始める</button><div id="msg"></div></div>
+<div class="card"><h2>どんな対局か</h2><ul>
+<li>te-kyoshi（Arrow の判断から学んだ AI）の席に座り、その席の判断を全部、自分で選びます。</li>
+<li>選んだ後に、te-kyoshi と Arrow ならどう打ったか（選ぶ手と、候補ごとの割合）が出ます。「次へ」で次の判断へ進みます。</li>
+<li>ほかの2人は AI です。1半荘目から、ほかの人と同じ山（配牌・ツモ）で打ちます。</li>
+<li>止める時は、対局の画面の「対局を止める」を押します。この画面を閉じたり読み直したりすると、打っている半荘はそこで終わります。</li>
+<li>初めて開いた時は、AI と卓の部品を読み込むので、始められるまで少し時間がかかります。</li>
+</ul></div>
+<div class="card"><h2>記録について</h2><ul>
+<li>選んだ手・考えた時間と、対局の牌譜を、この携帯（パソコン）の閲覧ソフトの中に記録します。どこにも送りません。</li>
+<li>「記録を書き出す」で、記録を1つの zip にできます。</li>
+</ul><div style="margin-top:10px"><button type="button" class="sub2" id="export">記録を書き出す</button></div><div id="emsg"></div></div>
+<p class="ver" id="ver"></p>
+</main>
+<iframe id="game" title="ザン三麻　指導対局"></iframe>
+<div id="over"><div><button type="button" class="sub2" id="overclose">牌譜を閉じる</button></div><iframe id="overframe" title="牌譜"></iframe></div>
+<script type="module" src="./host.js"></script>
+</body></html>
