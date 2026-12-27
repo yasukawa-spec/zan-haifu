@@ -1,13 +1,13 @@
 {
  "commit": "6408bec6307974947b92122a9e6dcb288561d225",
- "dirty": false,
- "made": "2026-12-27T13:26:08+09:00",
+ "dirty": true,
+ "made": "2026-12-27T14:56:25+09:00",
  "pyodide": "314.0.8",
  "arrow": {
   "opts": {}
  },
  "files": {
-  "index.html": "f2196ea8aaa47de48aa3b217fd99f007ab83b66cb165180578497e0d8acdda61",
+  "index.html": "911ec5cd6f7128170e384b0bc7e7cca9bd9bc0e7e8312542272867d36701d465",
   "host.js": "bcd5f21f6b41f058866a2eac9e1d44fc30b3c5cce33e994c1ac51855804768ae",
   "worker.mjs": "f1b756ee6bad1a4d2e60a3c8a4bc9fe8d8e7e9d27a50f6ffa4c13bf98397b7c4",
   "core.mjs": "dce721b0d8af7d7b6e4db956868546f4899305ef4bcf2deba5aa37ca28c57279",
@@ -16,7 +16,7 @@
   "zl/rules.mjs": "5ff048de3e7eb7081935b8e82ab9df11e75fe336fb7006df8f425a49f8203190",
   "zl/score.mjs": "0958fe0890ee6239202760ac49329583d085fe212bbcefde3fe3e6a19ee4bc90",
   "zl/sim/bridge_web.mjs": "23bc65ff8b93101fcd8beec54f080a3551da66ae27b9f30f274aa54967e1ba76",
-  "py.zip": "3921b4bf63be4c6099204bfd0af6a23b7feed3cccb6aad938d8ffd2112a09fd1",
+  "py.zip": "2b38a553258213159919259b1f59b8b16c26833eea4268656ccf829ea00ecd5f",
   "pyodide/pyodide.mjs": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
   "pyodide/pyodide.asm.mjs": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
   "pyodide/pyodide.asm.wasm": "e14d49ceca9b4a0e274ea918f3a898de2d3880b6e5573a6cfe1a2267ecc70329",
@@ -93,7 +93,7 @@
   "zanleague/kifu/2026-12-12_天晴戦決勝/hai/W.png": "014d9c6e90777dc3062bdd83aaa0089760b853271b265b2f9b060a3ecca6ba94",
   "zanleague/kifu/2026-12-12_天晴戦決勝/hai/b.png": "49a2c56e2b910a1db8c351c5074a6602fb1f3a9698f66ba7d80efd3bf1c48b34",
   "zanleague/shidou-web/kyoshi_np.py": "386613d5e3ea2cd5e294535ed128e546c37ded6e47b2cfa07805a77b4264e036",
-  "zanleague/shidou-web/shidou_web.py": "4dcc751a7f378d968e3fc0d05fb5c316b98fe330c7d601bd5b3e671dc1b2db64",
+  "zanleague/shidou-web/shidou_web.py": "4010802723c968f0db03a3223368fe8c6ed58dbfeb99edc64017a17b16bdec0e",
   "zanleague/sim/danger_all_build.py": "be8ae9c3c11ff03cbca90cbedf91741f7b6814ca03eec77299883082123e8447",
   "zanleague/sim/open_danger_build.py": "e772b22349970bfb386dca1ddb5a4ed6464909249f9aecbd11ad8499a149e9e6",
   "zanleague/sim/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -139,8 +139,8 @@
   "zanleague/taikyoku-douga/kiroku.py": "86970facf380a8ef55c7e3a01bdb3d01e99467e255d0995e932e311779a7a93c",
   "zanleague/taikyoku-douga/nama_taisen.py": "86aa40b6ca3a8d9625670b7cdfda19b0a04fb5b546f172f242ddbf869231d14e",
   "zanleague/taikyoku-douga/shidou_lobby.py": "49efb6e71051347143031e3c2e512431af1c071d17763be148f6c6245cec98bc",
-  "zanleague/taikyoku-douga/shidou_page.html": "8946de2b16c27d13b1d524caa2b3404bbf665361777970a61bcb0d616a032e6a",
-  "zanleague/taikyoku-douga/shidou_taisen.py": "64de9768b6f3f43beb988814fdc3b05f8a3441fc69e11429d146cfa78f83f6c6",
+  "zanleague/taikyoku-douga/shidou_page.html": "d0fe890492adfd87e898c230450f9c0f069c5a2727257a3fba8859c07d72641e",
+  "zanleague/taikyoku-douga/shidou_taisen.py": "d6caab23a7af27b02afed065759aae1dafb2e1697f23c112de50c311937e9830",
   "zanleague/taikyoku-douga/shidou_talk.py": "0f8d6421f4fa60762fba812a312d29e0cd80f194aee18c050c3ff39cb12a460d"
  }
 }
